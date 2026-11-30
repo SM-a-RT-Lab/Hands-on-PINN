@@ -29,16 +29,15 @@ This laboratory allows participants to investigate the influence of data loss, p
 
 The first laboratory considers a damped mass–spring system governed by
 
-\[
-m\frac{d^2x}{dt^2}+c\frac{dx}{dt}+kx=0,
-\]
+$$
+m\frac{d^2x}{dt^2}+c\frac{dx}{dt}+kx=0
+$$
 
 where:
-
-- \(m\) denotes the mass,
-- \(c\) denotes the damping coefficient,
-- \(k\) denotes the stiffness coefficient,
-- \(x(t)\) represents displacement.
+- $m$ denotes the mass,
+- $c$ denotes the damping coefficient,
+- $k$ denotes the stiffness coefficient,
+- $x(t)$ represents displacement.
 
 The combined physics-guided objective is
 
