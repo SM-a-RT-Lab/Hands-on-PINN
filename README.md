@@ -41,21 +41,21 @@ where:
 
 The combined physics-guided objective is
 
-\[
+$$
 \mathcal{L}_{total}
 =
 \lambda_d\mathcal{L}_{data}
 +
-\lambda_p\mathcal{L}_{physics},
-\]
+\lambda_p\mathcal{L}_{physics}
+$$
 
 where \(\lambda_d\) and \(\lambda_p\) control the contributions of data fidelity and physical consistency, respectively.
 
 The physics residual is defined as
 
-\[
-r(t)=m\hat{x}''(t)+c\hat{x}'(t)+k\hat{x}(t).
-\]
+$$
+r(t)=m\hat{x}''(t)+c\hat{x}'(t)+k\hat{x}(t)
+$$
 
 Minimizing the residual encourages the learned approximation to satisfy the governing differential equation.
 
