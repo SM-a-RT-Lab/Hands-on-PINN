@@ -106,7 +106,9 @@ async function discoverModules() {
         return r.ok ? n : null;
       } catch {return null;}
     }));
-    const numbers = checked.filter(n=>n!==null);
+    // Always retain the established modules, including Module 0.
+    // A temporary HEAD failure must not hide their cards.
+    const numbers = [...FALLBACK, ...checked.filter(n=>n!==null)];
     if (root.some(entry=>entry.type==='file' && entry.name==='index.html')) numbers.push(1);
     if (!numbers.length) throw new Error('No published module pages found');
     render(numbers);
@@ -120,6 +122,8 @@ async function discoverModules() {
   }
 }
 refreshButton.addEventListener('click', discoverModules);
+// Show Modules 0–3 immediately, then augment them with discovered modules.
+render(FALLBACK);
 discoverModules();
 </script>
 </body>
